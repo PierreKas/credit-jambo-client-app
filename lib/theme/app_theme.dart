@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 class AppTheme {
@@ -14,7 +13,7 @@ class AppTheme {
   static const Color successColor = Color(0xFF27AE60);
   static const Color infoColor = Color(0xFF2F80ED);
   static const Color warningColor = Color(0xFFE2B93B);
-  static const Color black1Color = Color(0x00000000);
+  static const Color black1Color = Color(0xFF000000);
   static const Color black2Color = Color(0xFF1D1D1D);
   static const Color black3Color = Color(0xFF282828);
   static const Color whiteColor = Color(0xFFFFFFFF);

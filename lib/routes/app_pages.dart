@@ -19,63 +19,13 @@ class AppPages {
     GetPage(name: AppRoutes.homeScreen, page: () => const HomeScreen()),
     GetPage(name: AppRoutes.getLoanScreen, page: () => const GetLoanScreen()),
     GetPage(name: AppRoutes.payLoanScreen, page: () => const PayLoanScreen()),
-    GetPage(name: AppRoutes.LoginScreen, page: () => const LoginScreen()),
+    GetPage(name: AppRoutes.loginScreen, page: () => const LoginScreen()),
     GetPage(
-      name: AppRoutes.DashboardScreen,
+      name: AppRoutes.dashboardScreen,
       page: () => const DashboardScreen(),
     ),
-    GetPage(name: AppRoutes.RegisterScreen, page: () => const RegisterScreen()),
-    GetPage(name: AppRoutes.DepositScreen, page: () => const DepositScreen()),
-    GetPage(name: AppRoutes.WithdrawScreen, page: () => const WithdrawScreen()),
-
-    /**
-     * static const String LoginScreen = '/login';
-  static const String RegisterScreen = '/register';
-  static const String DashboardScreen = '/dashboard';
-  static const String DepositScreen = '/deposit';
-  static const String WithdrawScreen = '/withdraw';
-     */
-    // GetPage(name: AppRoutes.analytics, page: () => const Analytics()),
-    // GetPage(name: AppRoutes.baseLayout, page: () => const BaseLayout()),
-    // GetPage(name: AppRoutes.homeScreen, page: () => const Home()),
-    // GetPage(name: AppRoutes.packagesScreen, page: () => const Packages()),
-
-    // GetPage(name: AppRoutes.quickScreen, page: () => const Quick()),
-    // GetPage(name: AppRoutes.supportScreen, page: () => const Support()),
-
-    // GetPage(name: AppRoutes.home, page: () => const HomeScreen(),
-    //  binding: BindingsBuilder(() {
-    //     Get.put(MainController());
-    //   }),),
-    // GetPage(name: AppRoutes.main, page: () => const MainScreen(),
-    //  binding: BindingsBuilder(() {
-    //     Get.put(MainController());
-    //   }),),
-    // GetPage(name: AppRoutes.profile, page: () => const ProfileScreen(), binding: BindingsBuilder(() {
-    //     Get.put(ProfileController());
-    //   }),),
-    // GetPage(name: AppRoutes.chat, page: () => const ChartScreen(), binding: BindingsBuilder(() {
-    //     Get.put(ChartController());
-    //   }),),
-    // GetPage(name: AppRoutes.usersList, page: () => const UsersListScreen(), binding: BindingsBuilder(() {
-    //     Get.put(UsersListController());
-    //   }),),
-    // GetPage(name: AppRoutes.friends, page: () => const FriendsScreen(), binding: BindingsBuilder(() {
-    //     Get.put(FriendsController());
-    //   }),),
-    // GetPage(
-    //   name: AppRoutes.friendRequest,
-    //   page: () => const FriendsRequestsScreen(),
-    //   binding: BindingsBuilder(() {
-    //     Get.put(FriendsRequestsController());
-    //   }),
-    // ),
-    //   GetPage(
-    //   name: AppRoutes.notifications,
-    //   page: () => const NotificationsScreen(),
-    //   binding: BindingsBuilder(() {
-    //     Get.put(NotificationsController());
-    //   }),
-    // ),
+    GetPage(name: AppRoutes.registerScreen, page: () => const RegisterScreen()),
+    GetPage(name: AppRoutes.depositScreen, page: () => const DepositScreen()),
+    GetPage(name: AppRoutes.withdrawScreen, page: () => const WithdrawScreen()),
   ];
 }

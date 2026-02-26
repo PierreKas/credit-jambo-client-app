@@ -6,9 +6,9 @@ class AppRoutes {
   static const String getLoanScreen = '/get-loan';
   static const String payLoanScreen = '/pay-loan';
 
-  static const String LoginScreen = '/login';
-  static const String RegisterScreen = '/register';
-  static const String DashboardScreen = '/dashboard';
-  static const String DepositScreen = '/deposit';
-  static const String WithdrawScreen = '/withdraw';
+  static const String loginScreen = '/login';
+  static const String registerScreen = '/register';
+  static const String dashboardScreen = '/dashboard';
+  static const String depositScreen = '/deposit';
+  static const String withdrawScreen = '/withdraw';
 }

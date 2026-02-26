@@ -40,7 +40,7 @@ class _SplashScreenState extends State<SplashScreen>
     await Future.delayed(Duration(milliseconds: 500));
 
     ///As I don't have authentication yet
-    Get.offAllNamed(AppRoutes.LoginScreen);
+    Get.offAllNamed(AppRoutes.loginScreen);
     // Get.offAllNamed(AppRoutes.baseLayout);
 
     // if (authController.isAuthenticated) {
